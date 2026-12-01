@@ -2,6 +2,8 @@
 
 A responsive product catalog with cascading filters, URL-persisted state, and a simulated data-loading flow. Built for the **1st Code Challenge W5**.
 
+**Public repository:** [github.com/AI-NovaNX/dynamic-product-catalog](https://github.com/AI-NovaNX/dynamic-product-catalog)
+
 ## Features
 
 - Cascading `Main Category → Sub-Category → Brand` filters.
@@ -12,7 +14,7 @@ A responsive product catalog with cascading filters, URL-persisted state, and a 
 - React Router Data API loader with simulated latency.
 - Accessible labels, disabled states, semantic product `<section>`, and the required breadcrumb attributes.
 - Responsive product grid for mobile, tablet, and desktop.
-- Unit tests for progressive filtering, invalid URL combinations, and currency formatting.
+- Unit and integration tests for filtering, URL hydration, DOM requirements, invalid URL combinations, and currency formatting.
 
 ## Tech Stack
 
@@ -114,12 +116,14 @@ The Reset Filter button clears every search parameter. All products return, the 
 
 ## Testing
 
-The unit suite covers:
+The automated test suite covers:
 
 1. Initial state and all-product result.
 2. Progressive category, sub-category, and brand filtering.
 3. Rejection of invalid dependent URL parameters.
 4. Indonesian Rupiah formatting.
+5. Initial dropdown enabled and disabled states.
+6. URL hydration plus the required breadcrumb and semantic section DOM contracts.
 
 Run it with:
 
@@ -127,7 +131,7 @@ Run it with:
 npm test
 ```
 
-Current result: **4 tests passed**.
+Current result: **6 tests passed** across unit and integration suites.
 
 ## Visual Documentation
 
@@ -157,13 +161,13 @@ Final screenshots belong in `public/screenshots/` and should demonstrate:
 - [x] Refresh-persistent filters
 - [x] Reset Filter behavior
 - [x] Provided JSON data and simulated loader
-- [x] Unit tests and successful production build
+- [x] Unit and integration tests plus successful production build
 - [ ] Verified final screenshots (browser connector unavailable in the current session)
 
 ## Build Status
 
 ```text
-Test Files  1 passed (1)
-Tests       4 passed (4)
+Test Files  2 passed (2)
+Tests       6 passed (6)
 Production build completed successfully
 ```
