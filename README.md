@@ -14,6 +14,7 @@ A responsive product catalog with cascading filters, URL-persisted state, and a 
 - React Router Data API loader with simulated latency.
 - Accessible labels, disabled states, semantic product `<section>`, and the required breadcrumb attributes.
 - Responsive product grid for mobile, tablet, and desktop.
+- Locally served, freely licensed product imagery with documented attribution.
 - Unit and integration tests for filtering, URL hydration, DOM requirements, invalid URL combinations, and currency formatting.
 
 ## Tech Stack
@@ -25,7 +26,7 @@ A responsive product catalog with cascading filters, URL-persisted state, and a 
 - Vitest and Testing Library
 - npm
 
-No backend, external state manager, or form library is used.
+No backend, external state manager, or form library is used. Product image sources and licenses are documented in [`public/product-image/ATTRIBUTION.md`](./public/product-image/ATTRIBUTION.md).
 
 ## Getting Started
 
