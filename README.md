@@ -143,8 +143,6 @@ Save the final browser captures in `public/screenshots/` using the exact filenam
 **Filename:** `catalog-initial.png`<br>
 **Caption:** *Initial catalog — all products are displayed while dependent filters remain disabled.*
 
-> Screenshot placeholder: capture the page with no URL search parameters. Main Category must show its placeholder, Sub-category and Brand must be empty and disabled, the Reset Filter button must be disabled, and the product count must show 8 items. Include the breadcrumb, all three dropdowns, and the first row of products.
-
 ![Initial catalog — all products are displayed while dependent filters remain disabled](./public/screenshots/catalog-initial.png)
 
 ### Category selected
@@ -152,16 +150,12 @@ Save the final browser captures in `public/screenshots/` using the exact filenam
 **Filename:** `catalog-category-selected.png`<br>
 **Caption:** *Cascading filter — selecting Electronics enables only its related sub-categories.*
 
-> Screenshot placeholder: select Electronics only. The address bar must show `?category=C1`, Sub-category must be enabled with its placeholder visible, Brand must remain disabled, the breadcrumb must include Electronics, and the product count must show 4 items. Include the dropdown panel and visible filtered products.
-
 ![Cascading filter — selecting Electronics enables only its related sub-categories](./public/screenshots/catalog-category-selected.png)
 
 ### Fully filtered catalog
 
 **Filename:** `catalog-filtered.png`<br>
 **Caption:** *Complete cascading selection — Electronics, Laptop, and Asus display the matching product.*
-
-> Screenshot placeholder: select Electronics, Laptop, and Asus. The address bar must show `?category=C1&subcategory=S1&brand=B1`, all three dropdown values must be visible, the breadcrumb must show the full selection, the product count must show 1 item, and Asus ROG Zephyrus must be visible.
 
 ![Complete cascading selection — Electronics, Laptop, and Asus display the matching product](./public/screenshots/catalog-filtered.png)
 
@@ -181,7 +175,7 @@ Save the final browser captures in `public/screenshots/` using the exact filenam
 - [x] Reset Filter behavior
 - [x] Provided JSON data and simulated loader
 - [x] Unit and integration tests plus successful production build
-- [ ] Verified final screenshots (browser connector unavailable in the current session)
+- [x] Verified final screenshots
 
 ## Build Status
 
