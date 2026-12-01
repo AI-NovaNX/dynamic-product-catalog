@@ -136,17 +136,35 @@ Current result: **6 tests passed** across unit and integration suites.
 
 ## Visual Documentation
 
-Final screenshots belong in `public/screenshots/` and should demonstrate:
+Save the final browser captures in `public/screenshots/` using the exact filenames below. Keep the browser address bar visible so the URL-based state can be verified.
 
-1. The initial catalog with disabled dependent dropdowns.
-2. A fully selected filter chain and its filtered product result.
+### Initial catalog state
 
-> Screenshot capture is intentionally not fabricated. Add the verified browser captures as `catalog-initial.png` and `catalog-filtered.png`, then embed them below before submission.
+**Filename:** `catalog-initial.png`<br>
+**Caption:** *Initial catalog — all products are displayed while dependent filters remain disabled.*
 
-```md
-![Initial catalog](./public/screenshots/catalog-initial.png)
-![Filtered catalog](./public/screenshots/catalog-filtered.png)
-```
+> Screenshot placeholder: capture the page with no URL search parameters. Main Category must show its placeholder, Sub-category and Brand must be empty and disabled, the Reset Filter button must be disabled, and the product count must show 8 items. Include the breadcrumb, all three dropdowns, and the first row of products.
+
+![Initial catalog — all products are displayed while dependent filters remain disabled](./public/screenshots/catalog-initial.png)
+
+### Category selected
+
+**Filename:** `catalog-category-selected.png`<br>
+**Caption:** *Cascading filter — selecting Electronics enables only its related sub-categories.*
+
+> Screenshot placeholder: select Electronics only. The address bar must show `?category=C1`, Sub-category must be enabled with its placeholder visible, Brand must remain disabled, the breadcrumb must include Electronics, and the product count must show 4 items. Include the dropdown panel and visible filtered products.
+
+![Cascading filter — selecting Electronics enables only its related sub-categories](./public/screenshots/catalog-category-selected.png)
+
+### Fully filtered catalog
+
+**Filename:** `catalog-filtered.png`<br>
+**Caption:** *Complete cascading selection — Electronics, Laptop, and Asus display the matching product.*
+
+> Screenshot placeholder: select Electronics, Laptop, and Asus. The address bar must show `?category=C1&subcategory=S1&brand=B1`, all three dropdown values must be visible, the breadcrumb must show the full selection, the product count must show 1 item, and Asus ROG Zephyrus must be visible.
+
+![Complete cascading selection — Electronics, Laptop, and Asus display the matching product](./public/screenshots/catalog-filtered.png)
+
 
 ## Requirement Checklist
 
