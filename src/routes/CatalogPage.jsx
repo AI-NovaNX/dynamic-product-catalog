@@ -46,7 +46,7 @@ export function CatalogPage() {
           <div className="mt-10"><ProductGrid products={view.products} data={data} /></div>
         </div>
       </main>
-      <footer className="mt-10 border-t border-slate-200 bg-white"><div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-7 text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-10"><p>© 2026 Folio Catalog.</p><p>Built for simple, intentional shopping.</p></div></footer>
+      <footer className="mt-10 border-t border-slate-200 bg-white"><div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-7 text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-10"><p>© 2026 Dynamic Product Catalog.</p><p>Built for simple, intentional shopping.</p></div></footer>
     </div>
   );
 }
