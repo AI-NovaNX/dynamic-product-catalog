@@ -26,7 +26,7 @@ A responsive product catalog with cascading filters, URL-persisted state, and a 
 - Vitest and Testing Library
 - npm
 
-No backend, external state manager, or form library is used. Product image sources and licenses are documented in [`public/product-image/ATTRIBUTION.md`](./public/product-image/ATTRIBUTION.md).
+No backend, external state manager, or form library is used. Product image sources and licenses are documented in [`public/product-image/LICENSE.md`](./public/product-image/LICENSE.md).
 
 ## Getting Started
 
