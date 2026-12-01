@@ -4,6 +4,8 @@ A responsive product catalog with cascading filters, URL-persisted state, and a 
 
 **Public repository:** [github.com/AI-NovaNX/dynamic-product-catalog](https://github.com/AI-NovaNX/dynamic-product-catalog)
 
+**Live demo:** [dynamic-product-catalog-rust.vercel.app](https://dynamic-product-catalog-rust.vercel.app/)
+
 ## Features
 
 - Cascading `Main Category → Sub-Category → Brand` filters.
